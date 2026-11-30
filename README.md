@@ -1,58 +1,167 @@
+## About the Project
+
 <p align="center">
-  <img src="assets/banner.png" alt="BIRTHDAY Banner" width="100%">
-</p>
 
-# ◈ Interactive Birthday Celebration Experience
+<a href="https://github.com/ISBANDURAHUMAN-R/BIRTHDAY/actions/workflows/ci.yml"><img src="https://github.com/ISBANDURAHUMAN-R/BIRTHDAY/actions/workflows/ci.yml/badge.svg" alt="CI"></a>   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">   <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript ES6">
 
-[![CI](https://github.com/ISBANDURAHUMAN-R/BIRTHDAY/actions/workflows/ci.yml/badge.svg)](https://github.com/ISBANDURAHUMAN-R/BIRTHDAY/actions/workflows/ci.yml)
+✴︎ About
 
-## ◆ About the Project
-This repository hosts a self-contained interactive web greeting application built with modern front-end styling. Designed as a digital greeting card, it guides the user through an animated storytelling progression leading to a celebration reveal and personalized greeting.
+*Provide a concise project description.*
 
-## ❖ Key Features
+▣ Project Structure
+
+```text
+```text
+BIRTHDAY/
+├── .github/
+│   └── workflows/
+├── assets/
+│   └── banner.png
+├── .gitignore
+├── index.html
+├── LICENSE
+├── README.md
+├── script.js
+└── style.css
+```
+```
+
+❖ Key Features
+
 - Multi-stage interactive story progression with smooth section transitions.
 - Dark-mode visual presentation with starfield animations and glassmorphism cards.
 - HTML5 Canvas particle confetti burst upon reaching the reveal screen.
 - Responsive, lightweight client-side architecture requiring no backend or external frameworks.
 
-## ◆ System Architecture
+➵ Quick Start
+
+
+
+⬢ Technologies Used
+
+- **Markup & Styling:** HTML5, CSS3 (Keyframe Animations & Glassmorphism)
+- **Logic & Effects:** JavaScript (ES6 Vanilla), HTML5 Canvas API
+
+➴ System Architecture
+
 ```mermaid
 graph TD
-    subgraph UIProgression ["&nbsp; Multi-Stage Interactive Flow &nbsp;"]
-        Start["&nbsp; Landing Screen &amp; &nbsp;<br/>&nbsp; Ambient Stars &nbsp;"] --> Step1["&nbsp; Stage 1: &nbsp;<br/>&nbsp; Narrative Journey &nbsp;"]
-        Step1 --> Step2["&nbsp; Stage 2: &nbsp;<br/>&nbsp; Memory Timeline &nbsp;"]
-        Step2 --> Reveal["&nbsp; Celebration &nbsp;<br/>&nbsp; Reveal Stage &nbsp;"]
+    subgraph UIProgression ["Multi-Stage Flow"]
+        Start["Landing Screen\n&<br/>Ambient Stars"] --> Step1["Stage\n1:<br/>Narrative\nJourney"]
+        Step1 --> Step2["Stage 2:<br/>Memory\nTimeline"]
+        Step2 --> Reveal["Celebration<br/>Revea\nl Stage"]
     end
 
-    subgraph AnimationFX ["&nbsp; Visual &amp; Canvas FX Engine &nbsp;"]
-        Start --> Starfield["&nbsp; CSS3 Keyframe &nbsp;<br/>&nbsp; Ambient Stars &nbsp;"]
-        Reveal --> TriggerConfetti["&nbsp; Confetti Trigger &nbsp;<br/>&nbsp; Event &nbsp;"]
-        TriggerConfetti --> ConfettiEngine["&nbsp; HTML5 Canvas &nbsp;<br/>&nbsp; Particle Emitter &nbsp;<br/>&nbsp; Gravity • Drag &nbsp;"]
-        ConfettiEngine --> CanvasOverlay["&nbsp; Canvas Overlay &nbsp;<br/>&nbsp; Renderer Pass &nbsp;"]
+    subgraph AnimationFX ["Visual & Canvas FX"]
+        Start --> Starfield["CSS3\nKeyframe<br/>Ambient\nStars"]
+        Reveal --> TriggerConfetti["Confetti\nTrigger<br/>Event"]
+        TriggerConfetti --> ConfettiEngine["HTML5\nCanvas<br/>Particle\nEmitter<br/>Gravity &\nDrag"]
+        ConfettiEngine --> CanvasOverlay["Canvas\nOverlay<br/>Renderer\nPass"]
     end
 
-    subgraph StateMachine ["&nbsp; Client Transition Controller &nbsp;"]
-        NavButton["&nbsp; Next / Advance &nbsp;<br/>&nbsp; Actions &nbsp;"] --> TransitionState["&nbsp; Active Stage &nbsp;<br/>&nbsp; Transitioner &nbsp;"]
-        TransitionState --> DOMMutation["&nbsp; CSS Swapping &amp; &nbsp;<br/>&nbsp; Opacity Fades &nbsp;"]
+    subgraph StateMachine ["Transition\nController"]
+        NavButton["Next /\nAdvance<br/>Actions"] --> TransitionState["Active\nStage<br/>Transitioner\n"]
+        TransitionState --> DOMMutation["CSS Swapping\n&<br/>Opacity Fades"]
         DOMMutation --> UIProgression
     end
 ```
 
-## ⬢ Technologies Used
-- HTML5 & CSS3
-- JavaScript (ES6 Vanilla)
-- HTML5 Canvas API
+```mermaid
+flowchart LR
+    Open["Open\nindex.html<br/>in\nBrowser"] --> Landing["Render\nStarfield<br/>Landing\nScreen"]
+    Landing --> Advance["Click Next\nto<br/>Advance Stages"]
+    Advance --> Confetti["Trigger\nCanvas<br/>Confetti\nBurst"]
+    Confetti --> Greet["Display\nFinal<br/>Celebration\nCard"]
+```
 
-## § Requirements
+⟡ Requirements
+
 - Modern web browser
 
-## ▲ Installation & Execution
+▲ Installation
+
+
+
+※ Developer
+
+**Isbandu Rahuman R.**
+
+## About The Project
+
+This repository hosts a self-contained interactive web greeting application built with modern front-end styling. Designed as a digital greeting card, it guides the user through an animated storytelling progression leading to a celebration reveal and personalized greeting.
+
+## System Architecture
+
+```mermaid
+graph TD
+    subgraph UIProgression ["Multi-Stage Flow"]
+        Start["Landing Screen &<br/>Ambient Stars"] --> Step1["Stage 1:<br/>Narrative Journey"]
+        Step1 --> Step2["Stage 2:<br/>Memory Timeline"]
+        Step2 --> Reveal["Celebration<br/>Reveal Stage"]
+    end
+
+    subgraph AnimationFX ["Visual & Canvas FX"]
+        Start --> Starfield["CSS3 Keyframe<br/>Ambient Stars"]
+        Reveal --> TriggerConfetti["Confetti Trigger<br/>Event"]
+        TriggerConfetti --> ConfettiEngine["HTML5 Canvas<br/>Particle Emitter<br/>Gravity & Drag"]
+        ConfettiEngine --> CanvasOverlay["Canvas Overlay<br/>Renderer Pass"]
+    end
+
+    subgraph StateMachine ["Transition Controller"]
+        NavButton["Next / Advance<br/>Actions"] --> TransitionState["Active Stage<br/>Transitioner"]
+        TransitionState --> DOMMutation["CSS Swapping &<br/>Opacity Fades"]
+        DOMMutation --> UIProgression
+    end
+```
+
+## Workflow / Execution Flow
+
+```mermaid
+flowchart LR
+    Open["Open index.html<br/>in Browser"] --> Landing["Render Starfield<br/>Landing Screen"]
+    Landing --> Advance["Click Next to<br/>Advance Stages"]
+    Advance --> Confetti["Trigger Canvas<br/>Confetti Burst"]
+    Confetti --> Greet["Display Final<br/>Celebration Card"]
+```
+
+## Setup
+
 ```bash
-# Open index.html directly or serve locally
+git clone https://github.com/ISBANDURAHUMAN-R/BIRTHDAY.git
+cd BIRTHDAY
+```
+
+## Usage
+
+```bash
+
+## Open Index.Html Directly Or Serve Locally
+
 python -m http.server 8000
 ```
+
 Open `http://localhost:8000` in your web browser.
 
-## ※ Developer
-Developer: ISBANDU RAHUMAN R  
+## Testing
+
+The CI workflow verifies that `index.html` and `style.css` are present. No automated unit test suite is configured; verify animations and stage transitions manually in a browser.
+
+## Future Improvements
+
+- Optional background music toggle using the Web Audio API.
+- URL query parameter customization for recipient name and greeting message.
+- Replayable confetti bursts and shareable snapshot export.
+
+## Contribution
+
+Contributions are welcome. Fork the repository, create a feature branch, commit your changes, and open a pull request.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+## Developer / Credits
+
+Developer: Isbandu Rahuman R.  
 GitHub: https://github.com/ISBANDURAHUMAN-R
+
