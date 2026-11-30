@@ -11,38 +11,52 @@
 ▣ Project Structure
 
 ```text
-```text
-BIRTHDAY/
-├── .github/
-│   └── workflows/
-├── assets/
-│   └── banner.png
-├── .gitignore
-├── index.html
-├── LICENSE
-├── README.md
-├── script.js
-└── style.css
-```
+*No explicit structure section.*
 ```
 
 ❖ Key Features
 
-- Multi-stage interactive story progression with smooth section transitions.
-- Dark-mode visual presentation with starfield animations and glassmorphism cards.
-- HTML5 Canvas particle confetti burst upon reaching the reveal screen.
-- Responsive, lightweight client-side architecture requiring no backend or external frameworks.
+*List features here.*
 
 ➵ Quick Start
 
-
+*Fast start instructions.*
 
 ⬢ Technologies Used
 
-- **Markup & Styling:** HTML5, CSS3 (Keyframe Animations & Glassmorphism)
-- **Logic & Effects:** JavaScript (ES6 Vanilla), HTML5 Canvas API
+*List tech.*
 
 ➴ System Architecture
+
+```mermaid
+graph TD
+    subgraph UIProgression ["Multi-Stage Flow"]
+        Start["Landing\nScreen\n&<br/>Ambient\nStars"] --> Step1["Stage\n1:<br/>Narrati\nve\nJourney"]
+        Step1 --> Step2["Stage\n2:<br/>Memory\nTimelin\ne"]
+        Step2 --> Reveal["Celebration<br/>Revea\n\nl Stage"]
+    end
+
+    subgraph AnimationFX ["Visual & Canvas FX"]
+        Start --> Starfield["CSS3\nKeyframe<br/>Am\nbient\nStars"]
+        Reveal --> TriggerConfetti["Confetti\nTrigger<br/\n>Event"]
+        TriggerConfetti --> ConfettiEngine["HTML5\nCanvas<br/>Par\nticle\nEmitter<br/>Gra\nvity &\nDrag"]
+        ConfettiEngine --> CanvasOverlay["Canvas\nOverlay<br/>R\nenderer\nPass"]
+    end
+
+    subgraph StateMachine ["Transition\nControlle\nr"]
+        NavButton["Next\n/\nAdvance<br/>Actions\n"] --> TransitionState["Active\nStage<br/>Tra\nnsitioner\n"]
+        TransitionState --> DOMMutation["CSS\nSwapping\n&<br/>Opacit\ny Fades"]
+        DOMMutation --> UIProgression
+    end
+```
+
+```mermaid
+flowchart LR
+    Open["Open\nindex.html<br/>\nin\nBrowser"] --> Landing["Render\nStarfield<br/\n>Landing\nScreen"]
+    Landing --> Advance["Click\nNext\nto<br/>Advance\nStages"]
+    Advance --> Confetti["Trigger\nCanvas<br/>C\nonfetti\nBurst"]
+    Confetti --> Greet["Display\nFinal<br/>Ce\nlebration\nCard"]
+```
 
 ```mermaid
 graph TD
@@ -76,11 +90,11 @@ flowchart LR
 
 ⟡ Requirements
 
-- Modern web browser
+*Specify requirements.*
 
 ▲ Installation
 
-
+*Installation steps.*
 
 ※ Developer
 
