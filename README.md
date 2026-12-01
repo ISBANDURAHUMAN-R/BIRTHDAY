@@ -4,8 +4,8 @@
   <img src="assets/banner.png" alt="BIRTHDAY Banner" width="100%">
 </p>
 <p align="center">
-  <a href="https://isbandurahuman-r.github.io/KAGE-CARROM/">
-    <img src="https://img.shields.io/badge/PLAY-KAGE_CARROM-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play KAGE CARROM">
+  <a href="https://github.com/ISBANDURAHUMAN-R/BIRTHDAY">
+    <img src="https://img.shields.io/badge/VIEW-SOURCE_CODE-DC143C?style=for-the-badge&logo=github&logoColor=white" alt="View Source Code">
   </a>
 </p>
 
