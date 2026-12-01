@@ -3,6 +3,11 @@
 <p align="center">
   <img src="assets/banner.png" alt="BIRTHDAY Banner" width="100%">
 </p>
+<p align="center">
+  <a href="https://isbandurahuman-r.github.io/KAGE-CARROM/">
+    <img src="https://img.shields.io/badge/PLAY-KAGE_CARROM-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play KAGE CARROM">
+  </a>
+</p>
 
 <p align="center">
   An interactive digital greeting experience featuring animated storytelling and a personalized celebration reveal.
