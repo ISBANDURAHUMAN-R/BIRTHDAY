@@ -4,8 +4,8 @@
   <img src="assets/banner.png" alt="BIRTHDAY Banner" width="100%">
 </p>
 <p align="center">
-  <a href="https://github.com/ISBANDURAHUMAN-R/BIRTHDAY">
-    <img src="https://img.shields.io/badge/VIEW-SOURCE_CODE-DC143C?style=for-the-badge&logo=github&logoColor=white" alt="View Source Code">
+  <a href="https://isbandurahuman-r.github.io/BIRTHDAY/">
+    <img src="https://img.shields.io/badge/VISIT-LIVE_WEBSITE-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Live Website">
   </a>
 </p>
 
